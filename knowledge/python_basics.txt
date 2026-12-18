@@ -1,0 +1,12 @@
+Python is a high-level programming language.
+
+Python is widely used in Artificial Intelligence,
+Machine Learning, Web Development and Data Science.
+
+Python was created by Guido van Rossum.
+
+Python supports object-oriented programming.
+
+Python uses simple and readable syntax.
+
+c:\Users\Anush D\Downloads\python_learning_sample.pdf

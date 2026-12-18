@@ -1,0 +1,18 @@
+# Personal chatbot data
+chat_memory.json
+conversation_history.json
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE files
+.vscode/
+.idea/
